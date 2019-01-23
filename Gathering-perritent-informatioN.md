@@ -1,0 +1,3 @@
+#Gathering information perritent
+
+https://www.google.com/imgres?imgurl=https%3A%2F%2Fpreviews.thenewsmarket.com%2FPreviews%2Flamb%2FExternalAssets%2FMasterImage%2F61909_v5.JPEG&imgrefurl=http%3A%2F%2Fmedia.lamborghini.com%2F&docid=3Ayvzmk_BIsfdM&tbnid=K8ohoeqB3Xo8kM%3A&vet=10ahUKEwjGidj7gYPgAhVDVisKHQVKC2AQMwhoKAEwAQ..i&w=800&h=600&client=firefox-b-d&bih=654&biw=1366&q=lamborghini&ved=0ahUKEwjGidj7gYPgAhVDVisKHQVKC2AQMwhoKAEwAQ&iact=mrc&uact=8
