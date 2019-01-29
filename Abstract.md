@@ -3,6 +3,9 @@
 
 # Existing Solution:
 1.Hand Made Rangoli
+
 2.X-Y plotter
+
 3.Laser cutting plotter
+
 4.Vector Method
