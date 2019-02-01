@@ -1,0 +1,58 @@
+#
+****[Question/Answer/category]****
+
+SL No.|Question|Answer|Category
+-|-|-|-|
+1|what should be the cost  of the rangoli drawing machine?|Maximum $4000|Constraint
+2|whether the rangoli machine should be portable or not?|No| Function
+3|What is the maximum range limit for working of the machine?|700cm^2|Constraint
+4|How the dropping of rangoli controlled?|By applying required amount of pressure |Function
+5|What should be the size of machine?|35*25 cm|Objective
+6|What should be the volume of the cone carrying Rangoli?||objective
+7|How much the machine should maintain ground clearence?||objective
+8|What gestures are used to move the rangoli drawing machine?|Based on Arduino Programming|Function
+9|Does the machine should work on electricity or battery?|Electricity|Function
+10|What should be the duration of working of the machine?|1 Hour|Function
+11|How many rangoli colours should the machine should store|3-4|Objective
+12|How many patterns should the machine be able to draw|Multiple|objective
+
+
+*****Requirement table from the Survey*****
+
+SL No.|Observations and from Lit.survey|Requirements|
+-|-|-|
+1|Based on the Dimensions of the machine which can withstand the required load of the funnel[filled]| 35cm*25cm|
+2|on what guestures the machine should be able to draw the designs of rangoli|Based on Arduino Programming|
+3|Based on the cost of competing similar products in the market|$3500-$4000|
+4|With how many colours should the machine be able to draw the rangoli|Multiple|
+5|What should be the duration of working of the machine| Upto One Hour| 
+
+
+*******Pairwise Comparision Chart*******
+
+
+Objectives|Easy to Use|Stable|Cost Efficient|Time|Score|
+-|-|-|-|-|-|
+Easy to Use|****|1|0|1|2|
+Stable|0|****|0|1|1|
+Cost Efficient|0|0|****|1|1|
+Time|0|0|1|****|1|
+
+
+*****Problem Defination(Version 1.1)*****
+
+There is need to design multiple coloured rangoli drawing machine ,which is easy to use and may able to reduce the time and moreover should be stable on the surface.
+
+
+*****Problem Defination(Version 1.2)*****
+
+There is a need to design a rangoli drawing machine which should lay multiple coloured rangoli and the machine time consumption should be less.Thus the size of the machine should be normal and the range limit of working should be good enough.
+
+
+*****Problem Defination(Version 1.3)*****
+
+There is a need to design a rangoli drawing machine which should lay multiple colours,consumes less time and the machine should be of normal size and the working of the should last long.Thus the machine may able to draw any type of designs and the machine mechanism should be able to control the thickness of Rangoli .Hence the Rangoli Drawing Machine should be Cost Effective.
+
+
+
+
