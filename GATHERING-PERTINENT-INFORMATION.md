@@ -25,5 +25,6 @@ line may appear continuous to naked eye,it infact is a discrete set of points.
 Drawing Machine are often comprised of complex series of Pulleys and gears that drag stylus or pen across the paper to leave a mark.They may be operated by a windup mechanism,weights or levers.Some drawing machines are deployed that is they are setup and then operate for a short time using its mechanism,others are used to assists drawing and are operated by drawings illustrator.Some of these machines were invented for commercial purposes,such as enlarging and copying images, others were created more for entertainment means.Different types of machines were produced by instigating different swing paths and addition of complexity was added introduction of moving board to which paper was tapped.The artists Pablo Gracia has created an incredibly rich archive of drawing machines at the site.
 
 > > *****Sand Art Machine*****
+## components and sub-components
 
  
