@@ -27,13 +27,15 @@ Drawing Machine are often comprised of complex series of Pulleys and gears that 
 > > *****Sand Art Machine*****
 ## Components and Sub-components
 
-60 or 30 RPM DC motor :
 
-![60 or 30 RPM DC motor :](https://www.evelta.com/image/cache/data/Motor/150%20Rpm%20geared-750x750.jpg)
-                RPM of a DC motor with brush and without gears can be ganything from 500 to 5000. Most commonly used motors have an RPM of 2400 or 3600. ... When you o to a shop to buy a DC motor, you must specify the volts which is 12 in this case, the RPM, the watts and the direction of rotation (CW or CCW).
+2 Channel relay:![](https://images-na.ssl-images-amazon.com/images/I/51LxAHOB4fL.jpg)
+
+Description :
+	 	This is a 5V, 10A 2-Channel Relay interface board. It can be used to control various appliances, and other equipments with large current. ... It has a 1x4 (2.54mm pitch) pin header for connecting power (5V and 0V), and for controlling the 2 relays.
+
+Specifications:
+1.	Relay terminals are accessible with screw terminal.
+2.	The on board relay can handle current up to 10A.
 
 Applictions:
-		The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills.
-
-
- 
+		A relay is an electrically operated switch. Many relays use an electromagnet to mechanically operate a switch, but other operating principles are also used, such as solid-state relays. ... Relays were used extensively in telephone exchanges and early computers to perform logical operations.
