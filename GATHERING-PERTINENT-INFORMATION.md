@@ -26,9 +26,9 @@ Drawing Machine are often comprised of complex series of Pulleys and gears that 
 
 > > *****Sand Art Machine*****
 ## Components and Sub-components
+2 channel relay:
 
-
-2 Channel relay:![](https://images-na.ssl-images-amazon.com/images/I/51LxAHOB4fL.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/51LxAHOB4fL.jpg)
 
 Description :
 	 	This is a 5V, 10A 2-Channel Relay interface board. It can be used to control various appliances, and other equipments with large current. ... It has a 1x4 (2.54mm pitch) pin header for connecting power (5V and 0V), and for controlling the 2 relays.
