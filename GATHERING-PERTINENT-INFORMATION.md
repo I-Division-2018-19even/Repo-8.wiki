@@ -79,7 +79,7 @@ Working :
 Toy servo SG90 
 
 ![](http://www.eliotkaneleyenhorst.ca/images/category_20/Kids%20Toys%201pcs%20RC%20Micro%20Servo%209g%20SG90%20Servo%20For%20Arduino%20Aeromodelismo%20Align%20Trex%20450%20Airplane%20Helicopters%20Accessories%20OJsWGKSq.jpg)
-SERVO MOTOR SG90. DATA SHEET. Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.
+         SERVO MOTOR SG90. DATA SHEET. Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.
 
 Types of servo motors: 
 	            positional rotation, continuous rotation, and linear. Positional rotation servo: This is the most common type of servo motor. The output shaft rotates in about half of a circle, or 180 degrees.
@@ -90,7 +90,7 @@ working of the seroo motor SG90:
 
 Stepper motor 28BYJ48
 ![](https://img.dxcdn.com/productimages/sku_151607_1.jpg)
-		A stepper motor is a special type of electric motor that moves in increments, or steps, rather than turning smoothly as a conventional motor does. The size of the increment is measured in degrees and can vary depending on the application.
+A stepper motor is a special type of electric motor that moves in increments, or steps, rather than turning smoothly as a conventional motor does. The size of the increment is measured in degrees and can vary depending on the application.
 
 working:
 		The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles, and the rotor has six poles. The rotor will require 24 pulses of electricity to move the 24 steps to make one complete revolution.
