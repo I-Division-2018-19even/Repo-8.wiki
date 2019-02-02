@@ -26,6 +26,31 @@ Drawing Machine are often comprised of complex series of Pulleys and gears that 
 
 > > *****Sand Art Machine*****
 ## Components and Sub-components
+Arduino Mego
+
+![](https://images-na.ssl-images-amazon.com/images/I/61HFrqXmSqL._SL1000_.jpg)
+
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a 
+USB connection, a power jack, an ICSP header, and a reset button.
+
+Working:
+Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board. ... This is a screenshot of the Arduino IDE.
+
+Storage of memory:
+According to the Arduino documentation, the ATmega328 has 32KB of Flash memory for the bootloader + uploaded sketch, and only 2KB SRAM for runtime data. The ATmega2560 has quite a bit more, totalling 256KB and 8KB respectively.
+
+Ueses of Arduino bord:
+Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.
+
+
+
+
+
+
+
+
+
+
 2 channel relay:
 
 ![](https://images-na.ssl-images-amazon.com/images/I/51LxAHOB4fL.jpg)
