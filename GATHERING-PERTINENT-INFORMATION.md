@@ -40,16 +40,26 @@ Storage of memory:
 According to the Arduino documentation, the ATmega328 has 32KB of Flash memory for the bootloader + uploaded sketch, and only 2KB SRAM for runtime data. The ATmega2560 has quite a bit more, totalling 256KB and 8KB respectively.
 
 Ueses of Arduino bord:
-Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.
+          Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.
 
+USB Cables:
+![](https://aws.robu.in/wp-content/uploads/2015/01/58540_16995.jpg)
+          This is the most common A to B Male/Male type peripheral cable, the kind that's usually used for printers. Compatible with most SFE designed USB boards as well as USB Arduino boards like the Uno.
 
+IR sensor:
+![](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg)
+          An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
+Working:
+          An infrared sensor emits and/or detects infrared radiation to sense its surroundings. ... The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
+         An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations.
 
+60 or 30 RPM DC motor:
+![](https://www.evelta.com/image/cache/data/Motor/150%20Rpm%20geared-750x750.jpg)
+	   RPM of a DC motor with brush and without gears can be ganything from 500 to 5000. Most commonly used motors have an RPM of 2400 or 3600. ... When you o to a shop to buy a DC motor, you must specify the volts which is 12 in this case, the RPM, the watts and the direction of rotation (CW or CCW).
 
-
-
-
-
+Working principle:
+            A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.  This Insight will explore all the minor and major details that make the gear head and hence the working of geared DC motor.
 
 2 channel relay:
 
@@ -72,14 +82,16 @@ A potentiometer is a three-terminal resistor with a sliding or rotating contact 
 
 There are two major types: Rotary: The most common of variable resistor or potentiometer is a rotary version.
 
-working :
-		 A potentiometer has 3 pins. Two terminals (the blue and green) are connected to a resistive element and the third terminal (the black one) is connected to an adjustable wiper. The potentiometer can work as a rheostat (variable resistor) or as a voltage divider.
+working principle :
+	   A potentiometer has 3 pins. Two terminals (the blue and green) are connected to a resistive element and the third terminal (the black one) is connected to an adjustable wiper. The potentiometer can work as a rheostat (variable resistor) or as a voltage divider.
 
 Breadboard 440 pts:
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/1280px-Electronics-White-Breadboard.jpg?1549084074821)
-A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard .
 
-Working:
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/1280px-Electronics-White-Breadboard.jpg?1549084074821)
+
+             A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard .
+
+Working principle:
 		electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
 
 Application:
@@ -89,7 +101,7 @@ Application:
 ![](https://www.makerlab-electronics.com/my_uploads/2017/10/12V-2A-Power-Adapter-01.jpg)
 		A 12V (12 Volt) adapter is a certain power supply that could be plugged into the utility socket, at 110–220 volts AC, and provide 12 V output. ... It is simply a device contains a circuit that converts 220–110V AC to 12 V DC.
 
-Working:
+Working principle:
 		Voltage has to be an exact match. A 12V DC device needs a 12V DC adapter. ... If your device states it is 12V 3A, a 3A adapter can handle that load, but so can a 4A and 5A. The higher amperage (amp) power supply will not have to work as hard to handle a smaller load, and will run cooler and more stable.
 
 7805 IC : 
@@ -98,26 +110,26 @@ Working:
 		
 7809 Voltage regulator is a type of self-contained fixed linear voltage regulator integrated circuit. The IC belongs to 78xx voltage regulator family which is commonly used as the regulated power supply in electronic circuits The IC 7809 is not as popular as ic 7805.
 
-Working :
-		7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
+Working principle :
+	 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
 
 Toy servo SG90 
 ![](http://www.eliotkaneleyenhorst.ca/images/category_20/Kids%20Toys%201pcs%20RC%20Micro%20Servo%209g%20SG90%20Servo%20For%20Arduino%20Aeromodelismo%20Align%20Trex%20450%20Airplane%20Helicopters%20Accessories%20OJsWGKSq.jpg)
          SERVO MOTOR SG90. DATA SHEET. Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.
 
 Types of servo motors: 
-	            positional rotation, continuous rotation, and linear. Positional rotation servo: This is the most common type of servo motor. The output shaft rotates in about half of a circle, or 180 degrees.
+	  positional rotation, continuous rotation, and linear. Positional rotation servo: This is the most common type of servo motor. The output shaft rotates in about half of a circle, or 180 degrees.
 
 working of the seroo motor SG90:
-		Servos are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM), through the control wire. There is a minimum pulse, a maximum pulse, and a repetition rate. A servo motor can usually only turn 90° in either direction for a total of 180° movement.
-		The TowerPro SG90 9g Mini Servo is 180° rotation servo. It is a Digital Servo Motor which receives and processes PWM signal faster and better. It equips sophisticated internal circuitry that provides good torque, holding power, and faster updates in response to external forces.
+         Servos are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM), through the control wire. There is a minimum pulse, a maximum pulse, and a repetition rate. A servo motor can usually only turn 90° in either direction for a total of 180° movement.
+	 The TowerPro SG90 9g Mini Servo is 180° rotation servo. It is a Digital Servo Motor which receives and processes PWM signal faster and better. It equips sophisticated internal circuitry that provides good torque, holding power, and faster updates in response to external forces.
 
 Stepper motor 28BYJ48
 ![](https://img.dxcdn.com/productimages/sku_151607_1.jpg)
-A stepper motor is a special type of electric motor that moves in increments, or steps, rather than turning smoothly as a conventional motor does. The size of the increment is measured in degrees and can vary depending on the application.
+         A stepper motor is a special type of electric motor that moves in increments, or steps, rather than turning smoothly as a conventional motor does. The size of the increment is measured in degrees and can vary depending on the application.
 
-working:
-		The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles, and the rotor has six poles. The rotor will require 24 pulses of electricity to move the 24 steps to make one complete revolution.
+working principle:
+	The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles, and the rotor has six poles. The rotor will require 24 pulses of electricity to move the 24 steps to make one complete revolution.
 
 Application:
 1.Stepper motor 28BTJ48 is good for a CNC appliction.
@@ -127,5 +139,5 @@ Single strand wire:
 
 ![](https://www.tu-eshop.com/image/cache/catalog/Accessories/Single%20Strand%20Wire%20-%201A%20%20f-500x500.png) 
 		
-A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires are used to bear mechanical loads or electricity and telecommunications signals. Wire is commonly formed by drawing the metal through a hole in a die or draw plate.
-		At a given wire gauge, stranded is going to be larger than solid wire (it's the cross-sectional area of conductor that counts and there are going to be some air gaps between conductors with stranded). This could make a big difference if you have several cables in a limited space like an electrical box.
+          A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires are used to bear mechanical loads or electricity and telecommunications signals. Wire is commonly formed by drawing the metal through a hole in a die or draw plate.
+	  At a given wire gauge, stranded is going to be larger than solid wire (it's the cross-sectional area of conductor that counts and there are going to be some air gaps between conductors with stranded). This could make a big difference if you have several cables in a limited space like an electrical box.
