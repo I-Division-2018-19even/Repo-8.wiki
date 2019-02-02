@@ -30,7 +30,9 @@ Drawing Machine are often comprised of complex series of Pulleys and gears that 
 60 or 30 RPM DC motor :
 
 ![60 or 30 RPM DC motor :](https://www.evelta.com/image/cache/data/Motor/150%20Rpm%20geared-750x750.jpg)
-RPM of a DC motor with brush and without gears can be ganything from 500 to 5000. Most commonly used motors have an RPM of 2400 or 3600. ... When you o to a shop to buy a DC motor, you must specify the volts which is 12 in this case, the RPM, the watts and the direction of rotation (CW or CCW).
+                RPM of a DC motor with brush and without gears can be ganything from 500 to 5000. Most commonly used motors have an RPM of 2400 or 3600. ... When you o to a shop to buy a DC motor, you must specify the volts which is 12 in this case, the RPM, the watts and the direction of rotation (CW or CCW).
+
+Applictions:
 		The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills.
 
 
