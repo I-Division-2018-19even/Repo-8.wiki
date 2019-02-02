@@ -14,7 +14,7 @@ SL No.|Question|Answer|Category
 9|What should be the duration of working of the machine?|1 Hour|objective
 10|How many rangoli colours should the machine should store|3-4|Objective
 11|How many patterns should the machine be able to draw|Multiple|objective
-
+12|How could the machine be able to indicate the process of termination|Sensor|Function
 
 *****Requirement table from the Survey*****
 
@@ -67,9 +67,9 @@ There is a need to design a rangoli drawing machine which should lay multiple co
 
 SL no.|List of Functions
 -|-|
-1|The laying of rangoli through machine|
-
-
+1|The laying of rangoli through machine
+2|The Machine be able to draw Desirable Designs
+3|The Machine should be able to indicate the process of termination
 There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours),consumes less time and the machine should be of normal dimensions[35cm*25cm] and the working of the should last long(i.e one hour).Thus the machine may able to draw any type of designs[Based on Arduino Programming] and the machine mechanism should be able to control the thickness of Rangoli(upto 5mm) .Hence the Rangoli Drawing Machine should be Cost Effective[i.e $3500-4000].
 
 
