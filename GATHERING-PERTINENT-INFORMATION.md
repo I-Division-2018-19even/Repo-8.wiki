@@ -96,4 +96,9 @@ working:
 
 Application:
 1.Stepper motor 28BTJ48 is good for a CNC appliction.
-2.Stepper motor 28BTJ48 is control tutorial with code and circuit diagram. 
+2.Stepper motor 28BTJ48 is control tutorial with code and circuit diagram.
+
+Single strand wire:
+![](https://www.tu-eshop.com/image/cache/catalog/Accessories/Single%20Strand%20Wire%20-%201A%20%20f-500x500.png) 
+		A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires are used to bear mechanical loads or electricity and telecommunications signals. Wire is commonly formed by drawing the metal through a hole in a die or draw plate.
+		At a given wire gauge, stranded is going to be larger than solid wire (it's the cross-sectional area of conductor that counts and there are going to be some air gaps between conductors with stranded). This could make a big difference if you have several cables in a limited space like an electrical box.
