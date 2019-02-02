@@ -75,3 +75,7 @@ Working:
 
 Working :
 		7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
+
+Toy servo SG90 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUAAVwquqMaR35nY2_ZFHPiL8oq67jZ4KmRHQ_ZJbpX-Dp42zGpg)
