@@ -79,3 +79,12 @@ Working :
 Toy servo SG90 
 
 ![](http://www.eliotkaneleyenhorst.ca/images/category_20/Kids%20Toys%201pcs%20RC%20Micro%20Servo%209g%20SG90%20Servo%20For%20Arduino%20Aeromodelismo%20Align%20Trex%20450%20Airplane%20Helicopters%20Accessories%20OJsWGKSq.jpg)
+
+		SERVO MOTOR SG90. DATA SHEET. Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.
+
+Types of servo motors: 
+	            positional rotation, continuous rotation, and linear. Positional rotation servo: This is the most common type of servo motor. The output shaft rotates in about half of a circle, or 180 degrees.
+
+working of the seroo motor SG90:
+		Servos are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM), through the control wire. There is a minimum pulse, a maximum pulse, and a repetition rate. A servo motor can usually only turn 90° in either direction for a total of 180° movement.
+		The TowerPro SG90 9g Mini Servo is 180° rotation servo. It is a Digital Servo Motor which receives and processes PWM signal faster and better. It equips sophisticated internal circuitry that provides good torque, holding power, and faster updates in response to external forces.
