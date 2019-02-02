@@ -26,7 +26,7 @@ Drawing Machine are often comprised of complex series of Pulleys and gears that 
 
 > > *****Sand Art Machine*****
 ## Components and Sub-components
-Arduino Mego
+Arduino Mega
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61HFrqXmSqL._SL1000_.jpg)
 
