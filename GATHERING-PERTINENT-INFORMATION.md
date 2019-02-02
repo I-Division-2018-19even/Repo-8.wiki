@@ -49,3 +49,6 @@ There are two major types: Rotary: The most common of variable resistor or poten
 
 working :
 		 A potentiometer has 3 pins. Two terminals (the blue and green) are connected to a resistive element and the third terminal (the black one) is connected to an adjustable wiper. The potentiometer can work as a rheostat (variable resistor) or as a voltage divider.
+
+Breadboard 440 pts:
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/1280px-Electronics-White-Breadboard.jpg?1549084074821)
