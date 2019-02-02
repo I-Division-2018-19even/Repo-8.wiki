@@ -87,3 +87,14 @@ Types of servo motors:
 working of the seroo motor SG90:
 		Servos are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM), through the control wire. There is a minimum pulse, a maximum pulse, and a repetition rate. A servo motor can usually only turn 90° in either direction for a total of 180° movement.
 		The TowerPro SG90 9g Mini Servo is 180° rotation servo. It is a Digital Servo Motor which receives and processes PWM signal faster and better. It equips sophisticated internal circuitry that provides good torque, holding power, and faster updates in response to external forces.
+
+Stepper motor 28BYJ48
+![](https://img.dxcdn.com/productimages/sku_151607_1.jpg)
+		A stepper motor is a special type of electric motor that moves in increments, or steps, rather than turning smoothly as a conventional motor does. The size of the increment is measured in degrees and can vary depending on the application.
+
+working:
+		The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles, and the rotor has six poles. The rotor will require 24 pulses of electricity to move the 24 steps to make one complete revolution.
+
+Application:
+1.Stepper motor 28BTJ48 is good for a CNC appliction.
+2.Stepper motor 28BTJ48 is control tutorial with code and circuit diagram. 
