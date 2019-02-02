@@ -43,7 +43,9 @@ Applictions:
 Potentiometer 10k:
 ![](https://chioszrobots.files.wordpress.com/2015/05/potentiometer-10k-chiosz-robots-2.jpg?w=768&h=576)
 
-		A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.
+A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.
+
 There are two major types: Rotary: The most common of variable resistor or potentiometer is a rotary version.
+
 working :
 		 A potentiometer has 3 pins. Two terminals (the blue and green) are connected to a resistive element and the third terminal (the black one) is connected to an adjustable wiper. The potentiometer can work as a rheostat (variable resistor) or as a voltage divider.
