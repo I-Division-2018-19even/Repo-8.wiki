@@ -4,17 +4,16 @@
 SL No.|Question|Answer|Category
 -|-|-|-|
 1|what should be the cost  of the rangoli drawing machine?|Maximum $4000|Constraint
-2|whether the rangoli machine should be portable or not?|No| Function
+2|whether the rangoli machine should be portable or not?|No|Objective
 3|What is the maximum range limit for working of the machine?|700cm^2|Constraint
 4|How the dropping of rangoli controlled?|By applying required amount of pressure |Function
-5|What should be the size of machine?|35*25 cm|Objective
+5|What should be the size of machine?|35*25 cm|Constraints
 6|What should be the volume of the cone carrying Rangoli?||objective
-7|How much the machine should maintain ground clearence?||objective
-8|What gestures are used to move the rangoli drawing machine?|Based on Arduino Programming|Function
-9|Does the machine should work on electricity or battery?|Electricity|Function
-10|What should be the duration of working of the machine?|1 Hour|Function
-11|How many rangoli colours should the machine should store|3-4|Objective
-12|How many patterns should the machine be able to draw|Multiple|objective
+7|How much the machine should maintain ground clearence?|3.5-4cm|objective
+8|Does the machine should work on electricity or battery?|Electricity|Objective
+9|What should be the duration of working of the machine?|1 Hour|objective
+10|How many rangoli colours should the machine should store|3-4|Objective
+11|How many patterns should the machine be able to draw|Multiple|objective
 
 
 *****Requirement table from the Survey*****
@@ -41,15 +40,35 @@ Time|0|0|1|****|1|
 
 *****Problem Defination(Version 1.1)*****
 
+SL no.|List of objectives
+-|-|
+1| The Rangoli machine should be portable or not
+2| The Volume of the cone carrying Rangoli
+3| The Machine should maintain ground clearence
+4| The Duration of working of the machine
+5|  Drawing Multiple patterns
+
+
 There is need to design multiple coloured rangoli drawing machine ,which is easy to use and may able to reduce the time and moreover should be stable on the surface.
 
 
 *****Problem Defination(Version 1.2)*****
 
+SL no.|List of Constraints
+-|-|
+1|The Cost  of the rangoli drawing machine
+2|The maximum range limit for working of the machine
+3|The size of machine
+
 There is a need to design a rangoli drawing machine which should lay multiple coloured rangoli and the machine time consumption should be less.Thus the size of the machine should be normal and the range limit of working should be good enough.
 
 
 *****Problem Defination(Version 1.3)*****
+
+SL no.|List of Functions
+-|-|
+1|The laying of rangoli through machine|
+
 
 There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours),consumes less time and the machine should be of normal dimensions[35cm*25cm] and the working of the should last long(i.e one hour).Thus the machine may able to draw any type of designs[Based on Arduino Programming] and the machine mechanism should be able to control the thickness of Rangoli(upto 5mm) .Hence the Rangoli Drawing Machine should be Cost Effective[i.e $3500-4000].
 
