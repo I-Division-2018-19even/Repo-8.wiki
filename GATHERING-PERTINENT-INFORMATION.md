@@ -39,3 +39,6 @@ Specifications:
 
 Applictions:
 		A relay is an electrically operated switch. Many relays use an electromagnet to mechanically operate a switch, but other operating principles are also used, such as solid-state relays. ... Relays were used extensively in telephone exchanges and early computers to perform logical operations.
+
+Potentiometer 10k:
+![](https://chioszrobots.files.wordpress.com/2015/05/potentiometer-10k-chiosz-robots-2.jpg?w=768&h=576)
