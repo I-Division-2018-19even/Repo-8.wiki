@@ -77,7 +77,6 @@ Working :
 		7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
 
 Toy servo SG90 
-
 ![](http://www.eliotkaneleyenhorst.ca/images/category_20/Kids%20Toys%201pcs%20RC%20Micro%20Servo%209g%20SG90%20Servo%20For%20Arduino%20Aeromodelismo%20Align%20Trex%20450%20Airplane%20Helicopters%20Accessories%20OJsWGKSq.jpg)
          SERVO MOTOR SG90. DATA SHEET. Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.
 
