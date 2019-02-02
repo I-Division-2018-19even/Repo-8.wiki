@@ -67,9 +67,11 @@ Application:
 Working:
 		Voltage has to be an exact match. A 12V DC device needs a 12V DC adapter. ... If your device states it is 12V 3A, a 3A adapter can handle that load, but so can a 4A and 5A. The higher amperage (amp) power supply will not have to work as hard to handle a smaller load, and will run cooler and more stable.
 
-7805 IC :
+7805 IC : 
+
 ![](https://electronicsforu.com/wp-contents/uploads/2016/10/13660_7805_Voltage_Regulator_Front.png105cac9f-bbfb-40e7-90b2-e8bcf368359fLarge.jpg)
-		7809 Voltage regulator is a type of self-contained fixed linear voltage regulator integrated circuit. The IC belongs to 78xx voltage regulator family which is commonly used as the regulated power supply in electronic circuits The IC 7809 is not as popular as ic 7805.
+		
+7809 Voltage regulator is a type of self-contained fixed linear voltage regulator integrated circuit. The IC belongs to 78xx voltage regulator family which is commonly used as the regulated power supply in electronic circuits The IC 7809 is not as popular as ic 7805.
 
 Working :
 		7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
