@@ -48,6 +48,24 @@ The AxiDraw is a simple, modern, precise, and versatile pen plotter, capable of 
  This is one of project that is similar to our need statement. It makes patterns on mugs which is a cylindrical object. The process of building one can be obtained on ‘instructables .com’. The cylinder (mug) rotates on the axil of printer with marker gliding on the ceramic surface. The marker’s position is changed in such a way that its gliding path creates patters on the mug. This can be adopted to make the mechanism of the creation of patterns on the cylindrical cardboard.
 
 
+*******DIY PROJECTS*******
+
+1. https://youtu.be/nDm3xFxhslQ 
+2. https://youtu.be/rrRx82U7tc4
+3. https://youtu.be/SjtpnsZ2QJo
+4. https://youtu.be/YOMyAAoFnk4
+5..https://youtu.be/8kQ-_QBHwxI
+6. https://youtu.be/cTnqsJDY6n8
+7. https://youtu.be/r8s6GkPP5EM
+8. https://youtu.be/nDm3xFxhslQ
+9. https://youtu.be/gTH3VjvCfpA
+10. https://youtu.be/HqNNfz5rJiE
+11. https://youtu.be/OeswYL_EhH0
+12. https://youtu.be/T0jwdrgVBBc
+13. https://youtu.be/rmje3m8w25E
+14 .https://youtu.be/f0ASGn7V-E8
+15. https://youtu.be/aE1Ez7Oe3x4
+
 
 **********Components and Sub-components**********
 
