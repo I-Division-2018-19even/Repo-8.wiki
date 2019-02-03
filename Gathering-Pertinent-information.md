@@ -50,6 +50,9 @@ The AxiDraw is a simple, modern, precise, and versatile pen plotter, capable of 
 
 *******DIY PROJECTS*******
 
+
+
+
 1. https://youtu.be/nDm3xFxhslQ 
 2. https://youtu.be/rrRx82U7tc4
 3. https://youtu.be/SjtpnsZ2QJo
@@ -65,6 +68,10 @@ The AxiDraw is a simple, modern, precise, and versatile pen plotter, capable of 
 13. https://youtu.be/rmje3m8w25E
 14 .https://youtu.be/f0ASGn7V-E8
 15. https://youtu.be/aE1Ez7Oe3x4
+
+
+
+
 
 
 **********Components and Sub-components**********
