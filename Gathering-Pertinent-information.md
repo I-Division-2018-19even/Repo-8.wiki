@@ -226,6 +226,24 @@ Fig 3.3 Single strand wire [17]
 A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires are used to bear mechanical loads or electricity and telecommunications signals. Wire is commonly formed by drawing the metal through a hole in a die or draw plate.
  At a given wire gauge, stranded is going to be larger than solid wire (it's the cross-sectional area of conductor that counts and there are going to be some air gaps between conductors with stranded). This could make a big difference if you have several cables in a limited space like an electrical box.
 
+******Cost Estimation******
+si.no|COMPONENT|COST
+-|-|-|
+1|Arduino Mega + Cable|930.00
+2|IR Sensor|60.00
+3|60Rmp Gear DC Motor|170.00
+4|2CH Relay Module|140.00
+5|POT 10K|8.00
+6|Bread Boadrd 440pts|90.00
+7|Wire Stripper|55.00
+8|1/22 Wire Packet|35.00
+9|LED 5mm|2.00
+10|SG-90 Servo|170.00
+11|5V Stepper Motor + ULN2003 Drive|250.00
+12|Jumper Wire|3.00
+13|12V 2A Adapter|200.00
+14|7805 IC|15.00
+15|All in one Resistor Box1/4w|35.00
 # *******Refrence*******
 > > [1] https://www.indiamart.com/electro-magnitude-pune/electronics-automation.html
 
