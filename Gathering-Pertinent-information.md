@@ -197,7 +197,7 @@ Fig 2.9 7805 IC[14]
 
 ![](http://www.eliotkaneleyenhorst.ca/images/category_20/Kids%20Toys%201pcs%20RC%20Micro%20Servo%209g%20SG90%20Servo%20For%20Arduino%20Aeromodelismo%20Align%20Trex%20450%20Airplane%20Helicopters%20Accessories%20OJsWGKSq.jpg)
 
-Fig 3.1 7805 IC[14]
+Fig 3.1 Toy servo SG90 [15]
          
 
 
@@ -208,6 +208,8 @@ SERVO MOTOR SG90. Tiny and lightweight with high output power.Servos are control
 
 ![](https://img.dxcdn.com/productimages/sku_151607_1.jpg)
 
+Fig 3.2 Stepper motor 28BYJ48 [16]
+
   A stepper motor is a special type of electric motor that moves in increments, or steps, rather than turning smoothly as a conventional motor does. The size of the increment is measured in degrees and can vary depending on the application.
 The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles, and the rotor has six poles. The rotor will require 24 pulses of electricity to move the 24 steps to make one complete revolution.
 
@@ -215,7 +217,10 @@ The stepper motor uses the theory of operation for magnets to make the motor sha
 ***Single strand wire***
 
 
-![](https://www.tu-eshop.com/image/cache/catalog/Accessories/Single%20Strand%20Wire%20-%201A%20%20f-500x500.png) 
+![](https://www.tu-eshop.com/image/cache/catalog/Accessories/Single%20Strand%20Wire%20-%201A%20%20f-500x500.png)
+
+Fig 3.3 Single strand wire [17]
+ 
 
 
 A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires are used to bear mechanical loads or electricity and telecommunications signals. Wire is commonly formed by drawing the metal through a hole in a die or draw plate.
@@ -224,4 +229,12 @@ A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires 
 # *******Refrence*******
 > > [1] https://www.indiamart.com/electro-magnitude-pune/electronics-automation.html
 
+> > [2] https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=&url=https%3A%2F%2Fkitchendecor.club%2Ffiles%2Fillustrator-brushes-chains.html&psig=AOvVaw2_23dNb5qf1RrgT8MnFkmh&ust=1549293699614501
+
 > > [3] https://www.pinterest.com/pin/214765475969142471/
+
+> > [4] https://www.pinterest.com/pin/147141112805849402/
+
+> > [5] https://cdn.instructables.com/FA7/ZIFL/HE7D9D24/FA7ZIFLHE7D9D24.LARGE.jpg?auto=webp&width=872&crop=3:2
+
+> > [6]
