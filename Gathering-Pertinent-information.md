@@ -226,7 +226,32 @@ Fig 3.3 Single strand wire [17]
 A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires are used to bear mechanical loads or electricity and telecommunications signals. Wire is commonly formed by drawing the metal through a hole in a die or draw plate.
  At a given wire gauge, stranded is going to be larger than solid wire (it's the cross-sectional area of conductor that counts and there are going to be some air gaps between conductors with stranded). This could make a big difference if you have several cables in a limited space like an electrical box.
 
+## ****Parts used as an electronic Component****
+
+Sl.no|Componets or Parts used|Mechanism/working principle identified|links
+-|-|-|-|
+1|Dc motor(12v)|It revolves and helps in movement||
+2|Servo motor|It helps in the timely opening and closing of the valves of the container||
+3|Arduino Mega|It helps in the storing of the command /data for execution||
+4|7805 IC|7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). ||
+
+## ****Parts used as an mechanical Component****
+
+Sl.no|Componets or Parts used|Mechanism/working principle identified|links
+-|-|-|-|
+1|Pulley|It helps for X and Y axis movement||
+2|Belt|To connect pulley||
+3|Cone shaped container|It helps in storing of the sand particles||
+4|Metallic Pillar|To support the body of machine|| 
+
+
+
+
+
+
+
 ******Cost Estimation******
+
 si.no|COMPONENT|COST
 -|-|-|
 1|Arduino Mega + Cable|930.00
@@ -244,7 +269,7 @@ si.no|COMPONENT|COST
 13|12V 2A Adapter|200.00
 14|7805 IC|15.00
 15|All in one Resistor Box1/4w|35.00
-# *******Refrence*******
+# *******Reference*******
 > > [1] https://www.indiamart.com/electro-magnitude-pune/electronics-automation.html
 
 > > [2] https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=&url=https%3A%2F%2Fkitchendecor.club%2Ffiles%2Fillustrator-brushes-chains.html&psig=AOvVaw2_23dNb5qf1RrgT8MnFkmh&ust=1549293699614501
@@ -255,4 +280,37 @@ si.no|COMPONENT|COST
 
 > > [5] https://cdn.instructables.com/FA7/ZIFL/HE7D9D24/FA7ZIFLHE7D9D24.LARGE.jpg?auto=webp&width=872&crop=3:2
 
-> > [6]
+> > [6] https://store.arduino.cc/usa/arduino-mega-2560-rev3
+
+> > [7] https://www.amazon.in/USB-Cables/b?ie=UTF8&node=1375287031
+
+> > [8] https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+
+> > [9] https://potentiallabs.com/cart/dc-motors-100rpm
+
+> > [10] https://www.amazon.com/Josyoo-Channel-Shield-Arduino-Raspberry/dp/B0116UX17Q
+
+> > [11] https://lh3.googleusercontent.com/VGZO0lzG7_nvpbJAh2qEYAWRzy3vQYtWyX0t60369qX_AaR0Ci17Cg7lJSzu2H5Ku-Ic6g=s113
+
+> > [12] https://upload.wikimedia.org/wikipedia/commons/1/19/Electronics-White-Breadboard.jpg
+
+> > [13] https://whatis.techtarget.com/definition/adapter
+
+> > [14] https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
+
+> > [15] https://www.robotshop.com/en/9g-micro-servo-motor-4-8v.html
+
+> > [16] https://www.module143.com/robotics/motor/stepper-motor
+
+> > [17] http://www.lurepartsonline.com/Online-Store/Quick-Strike-Live-Bait-Rigs/Quick-Strike-Sucker-Rig-Single-Treble-Fluor-Carbon-Stranded-Wire.html
+
+
+
+
+
+
+
+
+
+
+
