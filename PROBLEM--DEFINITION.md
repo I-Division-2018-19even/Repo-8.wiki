@@ -34,7 +34,7 @@ Objectives|Easy to Use|Stable|Cost Efficient|Time|Score|
 -|-|-|-|-|-|
 Easy to Use|****|1|0|1|2|
 Stable|0|****|0|1|1|
-Cost Efficient|0|1|****|1|2|
+Cost Efficient|1|0|****|1|2|
 Time|0|0|1|****|1|
 
 
