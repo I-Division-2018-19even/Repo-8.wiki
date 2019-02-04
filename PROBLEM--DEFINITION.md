@@ -8,7 +8,7 @@ SL No.|Question|Answer|Category
 3|What is the maximum range limit for working of the machine?|700cm^2|Constraint
 4|How the dropping of rangoli controlled?|By applying required amount of pressure |Function
 5|What should be the size of machine?|35*25 cm|Constraints
-6|What should be the volume of the cone carrying Rangoli?||objective
+6|What should be the volume of the cone carrying Rangoli?|200cm^3|objective
 7|How much the machine should maintain ground clearence?|3.5-4cm|objective
 8|Does the machine should work on electricity or battery?|Electricity|Objective
 9|What should be the duration of working of the machine?|1 Hour|constraint
