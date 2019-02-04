@@ -23,7 +23,7 @@ SL No.|Observations and from Lit.survey|Requirements|
 1|Based on the Dimensions of the machine which can withstand the required load of the funnel[filled]| 35cm*25cm|
 2|on what guestures the machine should be able to draw the designs of rangoli|Based on Arduino Programming|
 3|Based on the cost of competing similar products in the market|3500-4000|
-4|With how many colours should the machine be able to draw the rangoli|Multiple|
+4|Based on load of the funnel the machine should be designed|250 gms|
 5|What should be the duration of working of the machine| Upto One Hour| 
 
 
@@ -75,7 +75,7 @@ SL no.|List of Functions
 5|Indication of time duration
 
 
-There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours),consumes less time and the machine should be of  dimensions[35cm*25cm] and the machine should run more than an hour.Thus the machine should be able to draw any type of designs[Based on Arduino Programming] and the machine mechanism should be able to control the thickness of Rangoli(upto 5mm) .Hence the Rangoli Drawing Machine should be Cost Effective[i.e 3500-4000].
+There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours),consumes less time and the machine should be of  dimensions[35cm*25cm] and the machine should run more than an hour.Thus the machine should be able to draw any type of designs[Based on Arduino Programming] and the machine mechanism should be able to control the thickness of Rangoli(upto 5mm) .Hence the Rangoli Drawing Machine should be Cost Effective[i.e 3500-4000] and should indicate the process of termination.
 
 
 
