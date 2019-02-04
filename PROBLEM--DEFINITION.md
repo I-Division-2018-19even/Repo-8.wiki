@@ -75,7 +75,7 @@ SL no.|List of Functions
 5|Indication of time duration
 
 
-There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours),consumes less time and the machine should be of normal dimensions[35cm*25cm] and the working of the should last long(i.e one hour).Thus the machine may able to draw any type of designs[Based on Arduino Programming] and the machine mechanism should be able to control the thickness of Rangoli(upto 5mm) .Hence the Rangoli Drawing Machine should be Cost Effective[i.e 3500-4000].
+There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours),consumes less time and the machine should be of  dimensions[35cm*25cm] and the machine should run more than an hour.Thus the machine should be able to draw any type of designs[Based on Arduino Programming] and the machine mechanism should be able to control the thickness of Rangoli(upto 5mm) .Hence the Rangoli Drawing Machine should be Cost Effective[i.e 3500-4000].
 
 
 
