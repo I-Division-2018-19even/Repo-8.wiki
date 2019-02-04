@@ -63,7 +63,7 @@ SL no.|List of objectives
 5|  Drawing Multiple patterns
 
 
-There is need to design multiple coloured rangoli drawing machine ,which is easy to use and may able to reduce the time and moreover should be stable on the surface.
+There is need to design multiple coloured rangoli drawing machine which should lay the rangoli uniformly and neatly, and may able to reduce the time.
 
 
 *****Problem Defination(Version 1.2)*****
@@ -91,7 +91,7 @@ SL no.|List of Functions
 5|Indication of time duration
 
 
-There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours) uniformly, consumes less time and the machine should be of  dimensions[35cm * 30cm], Size of the Rangoli[A4 Sheet(21cm * 29.7cm)] and the machine should run atleast for an hour. The machine should be able to draw any type of designs neatly and the machine mechanism should be able to control the thickness of Rangoli(upto 1.5mm) . The Rangoli Drawing Machine should be Cost Effective[i.e Rs.3500-4000] and should indicate the process of termination.
+There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours) uniformly and it should be able to draw any type of designs neatly, consumes less time and the machine should be of  dimensions[35cm * 30cm], Size of the Rangoli[A4 Sheet(21cm * 29.7cm)],the machine mechanism should be able to control the thickness of Rangoli(upto 1.5mm)  and the machine should run atleast for an hour and it must be Cost Effective[i.e Rs.3500-4000]. The machine should be able to draw any type of designs neatly. The Rangoli Drawing Machine should indicate the process of termination.
 
 
 
