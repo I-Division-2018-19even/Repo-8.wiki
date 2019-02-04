@@ -1,3 +1,13 @@
+# ******INTRODUCTION******
+
+	Rangoli, one of the most beautiful and most pleasing art forms of India, is comprised of two words, 'rang' meaning 'color' and 'aavalli' meaning colored creepers' or 'row of colors'. Rangoli basically comprises of the art of making designs  on the walls or the floor of the house, using finely ground white powder along with different colors.[ ]
+
+Since rangolli is an form of art , its of great interest in present generation to create some  innovative machines  to improve this art and make it  as best as it can be.
+
+ Over the past few decades, art and tech have become more intertwined than ever before, whether it’s through providing new ways to mix different types of media, allowing more human interaction or simply making the process of creating it easier.[]  
+
+ Both technology and art define and continue to reshape the world we live in. Re-imagining what we know as real or as a solid ground, pushes not only our opinions and understandings of nature to the limits, but with new inventions and experiments, both the mind and the body, the language, and the world itself seems to be making room for a different sphere and fresh rules.[]
+
 # ********Existing Solutions********
 
 > > ****X Y Plotter****
