@@ -37,6 +37,11 @@ Stable|0|****|0|1|1|
 Cost Efficient|1|0|****|1|2|
 Time|0|0|1|****|1|
 
+Ranking the Objectives
+1.Easy to use
+2.Cost Efficient
+3.Stable 
+4.Time
 
 *****Problem Defination(Version 1.1)*****
 
