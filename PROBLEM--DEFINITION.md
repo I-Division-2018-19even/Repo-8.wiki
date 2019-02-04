@@ -11,8 +11,8 @@ SL No.|Question|Answer|Category
 6|What should be the volume of the cone carrying Rangoli?||objective
 7|How much the machine should maintain ground clearence?|3.5-4cm|objective
 8|Does the machine should work on electricity or battery?|Electricity|Objective
-9|What should be the duration of working of the machine?|1 Hour|objective
-10|How many rangoli colours should the machine should store|3-4|Objective
+9|What should be the duration of working of the machine?|1 Hour|constraint
+10|How many rangoli colours should the machine should store|3-4|constraint
 11|How many patterns should the machine be able to draw|Multiple|objective
 12|How could the machine be able to indicate the process of termination|Sensor|Function
 
