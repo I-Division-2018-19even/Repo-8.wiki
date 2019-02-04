@@ -65,6 +65,7 @@ There is a need to design a rangoli drawing machine which should lay multiple co
 
 *****Problem Defination(Version 1.3)*****
 
+
 SL no.|List of Functions
 -|-|
 1|The laying of rangoli through machine
@@ -72,6 +73,8 @@ SL no.|List of Functions
 3|The Machine should be able to indicate the process of termination
 4|Releasing of colour according to the need
 5|Indication of time duration
+
+
 There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours),consumes less time and the machine should be of normal dimensions[35cm*25cm] and the working of the should last long(i.e one hour).Thus the machine may able to draw any type of designs[Based on Arduino Programming] and the machine mechanism should be able to control the thickness of Rangoli(upto 5mm) .Hence the Rangoli Drawing Machine should be Cost Effective[i.e 3500-4000].
 
 
