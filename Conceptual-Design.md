@@ -19,7 +19,11 @@ SL.No|User interaction|System Behaviour
 -|-|-|
 1|Switch on/off|It Will give and take power supply to the system and from system
 2|Storing Rangoli powder|It will sense the presence of powder by weight and send the signal to flap to perform their task
-3|Selection of Design|It send the data(in terms of signal) to Draw Rangoli Through appropriate Movement of components 
+3|Selection of Design|It send the data(in terms of signal) to Draw Rangoli Through appropriate Movement of components
+# Functional Tree
+![add image](https://user-images.githubusercontent.com/46948112/52660130-01ae3400-2f25-11e9-9ad5-94ab63984a83.PNG)
+
+# Glass Box 
 # Morphological Chart
 SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-|-|
