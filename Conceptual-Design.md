@@ -1,6 +1,5 @@
 # Black Box
 ![add image](https://user-images.githubusercontent.com/46948112/52648320-53969000-2f0c-11e9-8ed5-d8aea35290a2.PNG)
-
 # Main Functions
 SL no.|List of Functions
 -|-|
@@ -13,8 +12,15 @@ SL no.|List of Functions
 7|Opening and Closing of the flap When signal is received
 8|Appropriate Movement of Components to Draw rangoli
 
+# User Interface
+![add image](https://user-images.githubusercontent.com/46948112/52651119-a0309a00-2f11-11e9-882f-e751e296a7be.PNG)
+# User interaction-System Behaviour
+SL.No|User interaction|System Behaviour
+-|-|-|
+1|Switch on/off|It Will give and take power supply to the system and from system
+2|Storing Rangoli powder|It will sense the presence of powder by weight and send the signal to flap to perform their task
+3|Selection of Design|It send the data(in terms of signal) to Draw Rangoli Through appropriate Movement of components 
 # Morphological Chart
-
 SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-|-|
 1|Energy Input|Dc Supply Battery|Power Supply adapter|Solar panel battery|Ac supply
