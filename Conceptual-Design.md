@@ -1,6 +1,21 @@
+# Black Box
+
+
+
+# Main Functions
+SL no.|List of Functions
+-|-|
+1|The laying of rangoli through machine
+2|The Machine be able to draw Desirable Designs
+3|The Machine should be able to indicate the process of termination
+4|Releasing of colour according to the need
+5|Indication of time duration
+6|Indication of empty storage
+7|Opening and Closing of the flap When signal is received
+8|Appropriate Movement of Components to Draw rangoli
+
 # Morphological Chart
 
- 
 SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-|-|
 1|Energy Input|Dc Supply Battery|Power Supply adapter|Solar panel battery|Ac supply
