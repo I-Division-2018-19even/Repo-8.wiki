@@ -37,4 +37,9 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 7|Micro Controller|Arduino|Rapsberry|Arm prossesser|Nxp
 8|Programming language|C-language|python|Simulink Programme|Arduino
 9|Storage Sensor|Ir Sensor|Ultrasonic Sensor|
-10|Indication After Completion|Led|Sound Beep|Display Message|Vibration               
+10|Indication After Completion|Led|Sound Beep|Display Message|Vibration
+# Concepts
+## 1. X-Y Plotter
+![add image](https://user-images.githubusercontent.com/46948112/52665171-f06b2480-2f30-11e9-823d-83c0d61dd12a.PNG)
+## 2. Robotic Arm
+               
