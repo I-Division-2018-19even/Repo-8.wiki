@@ -42,4 +42,5 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 ## 1. X-Y Plotter
 ![add image](https://user-images.githubusercontent.com/46948112/52665171-f06b2480-2f30-11e9-823d-83c0d61dd12a.PNG)
 ## 2. Robotic Arm
+![add image](https://user-images.githubusercontent.com/46948112/52665605-f8779400-2f31-11e9-8572-077c688508cc.PNG)
                
