@@ -11,6 +11,9 @@ SL no.|List of Functions
 6|Indication of empty storage
 7|Opening and Closing of the flap When signal is received
 8|Appropriate Movement of Components to Draw rangoli
+9|Maintaining thickness of the rangoli through out the design
+
+
 
 # User Interface
 ![add image](https://user-images.githubusercontent.com/46948112/52651119-a0309a00-2f11-11e9-882f-e751e296a7be.PNG)
