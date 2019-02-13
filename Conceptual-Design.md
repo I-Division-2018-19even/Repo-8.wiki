@@ -34,12 +34,11 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 2|Storage Unit|Funnel|Inclined tray|Cubodial|cylindrical
 3|Receive Signal|Bluetooth|Wi fi|Rf Module|Arduino
 4|Signal send by|Laptop|Mobile|Remote
-5|Motor Use|Dc Motor|Servo Motor|Ac Motor|Steeper motor
-6|Movement of Rangoli pen|Uniform|Steps Wise|X-Y plane
-7|Micro Controller|Arduino|Rapsberry|Arm prossesser|Nxp
-8|Programming language|C-language|python|Simulink Programme|Arduino
-9|Storage Sensor|Ir Sensor|Ultrasonic Sensor|
-10|Indication After Completion|Led|Sound Beep|Display Message|Vibration
+5|Movement|Dc Motor|Servo Motor|Ac Motor|Steeper motor
+6|Storage Sensor|Ir Sensor|Ultrasonic Sensor|
+7|Indication After Completion|Led|Sound Beep|Display Message|Vibration
+
+
 # Concepts
 ## 1. X-Y Plotter
 ![add image](https://user-images.githubusercontent.com/46948112/52665171-f06b2480-2f30-11e9-823d-83c0d61dd12a.PNG)
