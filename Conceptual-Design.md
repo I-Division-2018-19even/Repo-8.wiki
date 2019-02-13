@@ -21,8 +21,7 @@ SL.No|User interaction|System Behaviour
 2|Storing Rangoli powder|It will sense the presence of powder by weight and send the signal to flap to perform their task
 3|Selection of Design|It send the data(in terms of signal) to Draw Rangoli Through appropriate Movement of components
 # Functional Tree
-![add image](https://user-images.githubusercontent.com/46948112/52660130-01ae3400-2f25-11e9-9ad5-94ab63984a83.PNG)
-
+![add image](https://user-images.githubusercontent.com/46948112/52683161-034d1b80-2f68-11e9-8068-5370a5635236.PNG)
 # Glass Box
 ![add image](https://user-images.githubusercontent.com/46948112/52664172-573b0e80-2f2e-11e9-8ccc-c21013e914f2.PNG) 
 # Morphological Chart
