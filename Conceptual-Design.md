@@ -38,7 +38,8 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 6|Storage Sensor|Ir Sensor|Ultrasonic Sensor|
 7|Indication After Completion|Led|Sound Beep|Display Message|Vibration
 8|Mechanism|Linkage |Timing belt|Slider|
-9|Knob Type|Cone|
+9|Uniformity and thickness of Rangoli|Cone|Flip Flop|
+
 # Concepts
 ## 1. X-Y Plotter
 ![add image](https://user-images.githubusercontent.com/46948112/52665171-f06b2480-2f30-11e9-823d-83c0d61dd12a.PNG)
