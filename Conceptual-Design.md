@@ -1,6 +1,9 @@
+# Rangoli drawing machine
+
+## Problem Definition
+
 There is a need to design a rangoli drawing machine which should lay multiple colours(3-4 colours) uniformly and it should be able to draw any type of designs neatly. The machine should run atleast for an hour and it must be Cost Effective[i.e Rs.3500-4000] and  of dimension[35cm * 30cm], Size of the Rangoli[A4 Sheet(21cm * 29.7cm)],the machine mechanism should be able to control the thickness of Rangoli(upto 1.5mm) . The machine should be able to draw any type of designs neatly. The Rangoli Drawing Machine should indicate the process of termination.
 
-# Rangoli Drawing Machine
 
 
 
