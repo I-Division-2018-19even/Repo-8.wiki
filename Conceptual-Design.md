@@ -1,3 +1,8 @@
+#Rangoli Drawing Machine
+
+
+
+
 # Black Box
 ![add image](https://user-images.githubusercontent.com/46948112/52648320-53969000-2f0c-11e9-8ed5-d8aea35290a2.PNG)
 # Main Functions
@@ -32,7 +37,7 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-|-|
 1|Energy Input|Dc Supply Battery|Power Supply adapter|Solar panel battery|Ac supply
 2|Storage Unit|Funnel|Inclined tray|Cubodial|cylindrical
-3|signal send by|Laptop|Mobile|Remote
+3|Signal send by|Laptop|Mobile|Remote
 4|Receive Signal|Bluetooth|Wi fi|Rf Module|Arduino
 5|Mechanism|Linkage|Timing belt|Slider
 6|Movement|Dc Motor|Servo Motor|Stepper Motor|Ac Motor
