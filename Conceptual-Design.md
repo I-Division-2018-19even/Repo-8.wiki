@@ -32,13 +32,13 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-|-|
 1|Energy Input|Dc Supply Battery|Power Supply adapter|Solar panel battery|Ac supply
 2|Storage Unit|Funnel|Inclined tray|Cubodial|cylindrical
-3|Receive Signal|Bluetooth|Wi fi|Rf Module|Arduino
-4|Signal send by|Laptop|Mobile|Remote
-5|Movement|Dc Motor|Servo Motor|Ac Motor|Steeper motor
-6|Storage Sensor|Ir Sensor|Ultrasonic Sensor|
-7|Indication After Completion|Led|Sound Beep|Display Message|Vibration
-8|Mechanism|Linkage |Timing belt|Slider|
-9|Uniformity and thickness of Rangoli|Cone|Flip Flop|
+3|signal send by|Laptop|Mobile|Remote
+4|Receive Signal|Bluetooth|Wi fi|Rf Module|Arduino
+5|Mechanism|Linkage|Timing belt|Slider
+6|Movement|Dc Motor|Servo Motor|Stepper Motor|Ac Motor
+7|Storage Sensor|IR Sensor|Ultrasonic Sensor
+8|Uniformity and thickness of Rangoli|cone
+9|Indication After Complietaion|LED|Sound Beep|Display Message|Vibration
 
 # Concepts
 ## 1. X-Y Plotter
