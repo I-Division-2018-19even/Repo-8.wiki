@@ -36,13 +36,13 @@ SL.No|User interaction|System Behaviour
 SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-|-|
 1|Energy Input|Dc Supply Battery|Power Supply adapter|Solar panel battery|Ac supply
-2|Storage Unit|Funnel|Inclined tray|Cubodial|cylindrical
+2|Storage Unit|Small Bottle|Inclined tray|Cubodial|cylindrical
 3|Signal send by|Laptop|Mobile|Remote
 4|Receive Signal|Bluetooth|Wi fi|Rf Module|Arduino
 5|Mechanism|Linkage|Timing belt|Slider
 6|Movement|Dc Motor|Servo Motor|Stepper Motor|Ac Motor
 7|Storage Sensor|IR Sensor|Ultrasonic Sensor
-8|Uniformity and thickness of Rangoli|cone
+8|Uniformity and thickness of Rangoli|Cone|Pen|Funnel
 9|Indication After Complietaion|LED|Sound Beep|Display Message|Vibration
 
 # Concepts
