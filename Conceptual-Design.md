@@ -36,7 +36,9 @@ SL.No|User interaction|System Behaviour
 # Functional Tree
 ![add image](https://user-images.githubusercontent.com/46948112/52687706-22a07480-2f79-11e9-869e-2ff53e2a9666.PNG)
 # Glass Box
-![add image](https://user-images.githubusercontent.com/46948112/52664172-573b0e80-2f2e-11e9-8ccc-c21013e914f2.PNG) 
+
+![gb](https://user-images.githubusercontent.com/46929291/52851341-e1a48d80-313b-11e9-8507-163fceca0947.png)
+ 
 # Morphological Chart
 SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-|-|
