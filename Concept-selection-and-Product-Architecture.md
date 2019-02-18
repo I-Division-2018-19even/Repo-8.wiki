@@ -54,16 +54,27 @@ Sl no.|Subsystems name
 2|Storage unit
 3|Drawing unit
 
-
 # Interaction Details
 ## Sub System 1
 Interactions|Subsystem 2|Subsystem 3
 -|-|-
 Energy interaction|1|1
 Data interaction|1|1
-Material interaction|1|0
-Spatial interaction|1|0
+Material interaction|0|0
+Spatial interaction|0|0
 
+***Explanation***
+For (Subsystem 1 and Subsystem 2)
+-There is a flow of electrical energy from input unit to storage unit.
+-There is a flow of data(code for its respective design) from  input unit to storage unit.
+-There will be  no flow of Rangoli powder from input unit to storage unit.
+-There will be no spatial interaction between input unit and storage unit.
+
+For (For subsystem 1 and subsystem 3)
+-There is a flow of electrical energy from storage unit to drawing unit.
+-There is a flow of data(code for its respective design) from  storage unit to drawing unit.
+-There will be  no flow of Rangoli powder from storage unit to drawing unit.
+-There will be no spatial interaction between storage unit and drawing unit.
 
 ##  Sub System 2
 Interactions|Subsystem 1|Subsystem 3
