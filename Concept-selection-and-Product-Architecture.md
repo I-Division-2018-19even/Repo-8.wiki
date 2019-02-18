@@ -1,4 +1,4 @@
-## # Weightage for the stated objectives
+#  Weightage for the stated objectives
 
 Objectives|Weightage
 -|-
@@ -43,7 +43,7 @@ Uniformity|0|Servo motors are used in both datum and design 1 to control the flo
 
 
 
-#Identified Subsystems List
+# Identified Subsystems List
 
 Sl no.|Subsystems name
 -|-
