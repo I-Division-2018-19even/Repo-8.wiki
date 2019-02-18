@@ -14,10 +14,10 @@ Objectives|Weightage|Design Idea 1|Design Idea 2(Datum)|Design Idea 3|Design Ide
 Cleanliness|10|--|0|0|++
 Cost|9|+|0|--|++
 Uniformity|8|0|0|0|0
-Time|6|--|0|0|-
--ve score|-|-32|0|-18|-6
+Time|2|0|0|0|0
+-ve score|-|-20|0|-18|0
 +ve score|-|9|0|0|38
-Total|-|-23|0|-18|32
+Total|-|-11|0|-18|38
 
 # JUSTIFICATION
 ### Design NO 1
@@ -83,15 +83,15 @@ Spatial interaction|1|0
 
 SL.No|Function|Components
 -|-|-
-1|Energy Input	
-2|Storage Unit	
-3|Signal send by	
-4|Receive Signal	
-5|Mechanism	
-6|Movement
-7|Storage Sensor			
-8|Uniformity and thickness of Rangoli	Cone	Pen	Funnel	
-9|Indication After Complietaion	LED	Sound Beep	Display Message	Vibrat
+1|Energy Input|Power supply-adapter
+2|Storage Unit|Funnel
+3|Bypassing rangoli to end|Cone
+4|Signal|Bluetooth
+5|Receive Signal|Arduino 	
+6|Mechanism|Timing belt
+7|Movement|Stepper motor			
+8|Uniformity and thickness of Rangoli|Servo motor	
+9|Indication of Termination|LED
 
 
 
