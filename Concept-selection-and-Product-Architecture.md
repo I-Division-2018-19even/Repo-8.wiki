@@ -78,29 +78,79 @@ For (Subsystem 1 and Subsystem 2)
 
 For (For subsystem 1 and subsystem 3)
 
--There is a flow of electrical energy from storage unit to drawing unit.
+-There is a flow of electrical energy from input unit  to drawing unit.
 
--There is a flow of data(code for its respective design) from  storage unit to drawing unit.
+-There is a flow of data(code for its respective design) from  input unit  to drawing unit.
 
--There will be  no flow of Rangoli powder from storage unit to drawing unit.
+-There will be  no flow of Rangoli powder from input unit  to drawing unit.
 
--There will be no spatial interaction between storage unit and drawing unit.
+-There will be no spatial interaction between input unit and drawing unit.
 
 ##  Sub System 2
+
 Interactions|Subsystem 1|Subsystem 3
 -|-|-
 Energy interaction|0|1
 Data interaction|0|1
 Material interaction|0|1
-Spatial interaction|0|0
+Spatial interaction|0|1
+
+
+
+***Explanation***
+
+For (Subsystem 2 and Subsystem 1)
+
+-There is no flow of electrical energy from storage unit to input unit.
+
+-There is flow of data(code for its respective design) from storage unit to input unit
+
+-There will be  no flow of Rangoli powder from storage unit to input unit
+
+-There will be no spatial interaction between storage unit to input unit
+
+
+For (For subsystem 2 and subsystem 3)
+
+-There is a flow of electrical energy from storage unit to drawing unit.
+
+-There is a flow of data(code for its respective design) from  storage unit to drawing unit.
+
+-There will be flow of Rangoli powder from storage unit to drawing unit.
+
+-There will be  spatial interaction between storage unit and drawing unit.
+
 
 ##  Sub System 3
 Interactions|Subsystem 1|Subsystem 2
 -|-|-
 Energy interaction|0|0
-Data interaction|1|0
+Data interaction|0|0
 Material interaction|0|0
-Spatial interaction|1|0
+Spatial interaction|0|1
+
+
+
+For (Subsystem 3 and Subsystem 1)
+
+-There is no flow of electrical energy from drawing unit to input unit.
+
+-There is no flow of data(code for its respective design) from drawing unit to input unit.
+
+-There will be  no flow of Rangoli powder from drawing unit to input unit
+
+-There will be no spatial interaction between drawing unit to input unit
+
+
+For (For subsystem 3 and subsystem 2)
+
+-There is no flow of electrical energy from  drawing unit storage unit .
+
+-There is no flow of data(code for its respective design) from  drawing unit storage unit.
+
+-There will be  no flow of Rangoli powder from  drawing unit storage unit.
+
+-There will be spatial interaction between  drawing unit storage unit.
 
 
 # Functional Tree vs Components Hierarchy
