@@ -61,3 +61,26 @@ Data interaction|1|1
 Material interaction|1|0
 Spatial interaction|1|0
 
+
+##  Sub System 2
+Interactions|Subsystem 1|Subsystem 3
+-|-|-
+Energy interaction|0|1
+Data interaction|0|1
+Material interaction|0|1
+Spatial interaction|0|0
+
+##  Sub System 3
+Interactions|Subsystem 1|Subsystem 2
+-|-|-
+Energy interaction|0|0
+Data interaction|1|0
+Material interaction|0|0
+Spatial interaction|1|0
+
+
+# Functional Tree vs Components Hierarchy
+
+
+
+
