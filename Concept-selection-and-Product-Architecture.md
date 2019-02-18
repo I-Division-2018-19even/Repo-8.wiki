@@ -81,6 +81,18 @@ Spatial interaction|1|0
 
 # Functional Tree vs Components Hierarchy
 
+SL.No|Function|Components
+-|-|-
+1|Energy Input	
+2|Storage Unit	
+3|Signal send by	
+4|Receive Signal	
+5|Mechanism	
+6|Movement
+7|Storage Sensor			
+8|Uniformity and thickness of Rangoli	Cone	Pen	Funnel	
+9|Indication After Complietaion	LED	Sound Beep	Display Message	Vibrat
+
 
 
 
