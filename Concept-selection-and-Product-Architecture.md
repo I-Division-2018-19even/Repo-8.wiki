@@ -5,7 +5,7 @@ Objectives|Weightage
 Cleanliness|10
 Cost|9
 Uniformity|8
-Time|6
+Time|2
 
 # PUGH Chart
 
