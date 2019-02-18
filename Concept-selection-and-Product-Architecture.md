@@ -40,6 +40,8 @@ Objectives|Score given|Justification
 Cleanliness|20|Design 4 can be moved in x axis and y axis , hence  and draw the pattern neatly.
 Cost|18|High rpm motors are used in datum where as low rpm motors are used in design 4, hence design 4 is less expensive when compared to datum.
 Uniformity|0|Servo motors are used in both datum and design 1 to control the flow of rangoli,hence both the design does the same work of maintaining uniformity.
+# clustering of function and sub function into a subsystem
+![add image](https://user-images.githubusercontent.com/46940064/52942199-8d461b80-3390-11e9-9c73-aec1482ea2a9.png)
 
 
 
