@@ -60,5 +60,5 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 ## 3. Moving Rangoli Machine
 ![add image](https://user-images.githubusercontent.com/46948112/52665605-f8779400-2f31-11e9-8572-077c688508cc.PNG)
 ## 4. Axis draw V3
-![add image](https://user-images.githubusercontent.com/46948112/52665553-e72e8780-2f31-11e9-9fc5-5a9b52c1d035.PNG)
+![das](https://user-images.githubusercontent.com/46930486/53065062-1e7fd400-34f0-11e9-94b5-405bf87afbae.jpg)
                
