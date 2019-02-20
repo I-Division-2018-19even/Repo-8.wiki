@@ -54,7 +54,8 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 
 # Concepts
 ## 1. X-Y Plotter
-![abc](![das1](https://user-images.githubusercontent.com/46930486/53065347-43c11200-34f1-11e9-8990-ff16d9578164.jp)
+![add image](https://user-images.githubusercontent.com/46940064/53067227-46c00080-34f9-11e9-9ea4-3555b1ec73c9.jpeg)
+
 ## 2. Robotic Arm
 ![add image](https://user-images.githubusercontent.com/46948112/52665534-db42c580-2f31-11e9-8b05-34018d722a07.PNG)
 ## 3. Five bar linkage Machine
