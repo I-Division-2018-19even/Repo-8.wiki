@@ -57,8 +57,8 @@ SL.No|Function|Mean 1|Mean 2|Mean 3|Mean 4
 ![add image](https://user-images.githubusercontent.com/46948112/52665171-f06b2480-2f30-11e9-823d-83c0d61dd12a.PNG)
 ## 2. Robotic Arm
 ![add image](https://user-images.githubusercontent.com/46948112/52665534-db42c580-2f31-11e9-8b05-34018d722a07.PNG)
-## 3. Moving Rangoli Machine
-![add image](https://user-images.githubusercontent.com/46948112/52665605-f8779400-2f31-11e9-8572-077c688508cc.PNG)
+## 3. Five bar linkage Machine
+![das2](https://user-images.githubusercontent.com/46930486/53065546-1cb71000-34f2-11e9-8338-a99fab350bbd.jpg)
 ## 4. Axis draw V3
 ![das](https://user-images.githubusercontent.com/46930486/53065062-1e7fd400-34f0-11e9-94b5-405bf87afbae.jpg)
                
