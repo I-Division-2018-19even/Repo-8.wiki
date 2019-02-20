@@ -158,17 +158,8 @@ For (For subsystem 3 and subsystem 2)
 
 # Functional Tree vs Components Hierarchy
 
-SL.No|Function|Components
--|-|-
-1|Energy Input|Power supply-adapter
-2|Storage Unit|Funnel
-3|Bypassing rangoli to end|Cone
-4|Signal|Bluetooth
-5|Receive Signal|Arduino 	
-6|Mechanism|Timing belt
-7|Movement|Stepper motor			
-8|Uniformity and thickness of Rangoli|Servo motor	
-9|Indication of Termination|LED
+
+![add image](https://user-images.githubusercontent.com/46940064/53065939-c8ad2b00-34f3-11e9-941f-bd4f53ecee4a.PNG)
 
 
 
