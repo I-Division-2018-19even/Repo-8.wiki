@@ -43,6 +43,8 @@ Uniformity|0|Servo motors are used in both datum and design 1 to control the flo
 
 # Selected Design
 
+![add image](https://user-images.githubusercontent.com/46940064/53067227-46c00080-34f9-11e9-9ea4-3555b1ec73c9.jpeg)
+
 
 # clustering of function and sub function into a subsystem
 ![add image](https://user-images.githubusercontent.com/46940064/52942199-8d461b80-3390-11e9-9c73-aec1482ea2a9.png)
