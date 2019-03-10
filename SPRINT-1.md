@@ -18,11 +18,7 @@
 
 
 ## FLOWCHART
-
-
-
-
-
+![add image](https://user-images.githubusercontent.com/46940064/54084289-de747a00-4354-11e9-9e33-f1057cf348d1.PNG)
 
 
 
