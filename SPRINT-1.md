@@ -60,7 +60,9 @@ Sl.no.|Name of the Material|Quantity|Price
 13|12v 2A Adapter|1|200
 14|7805 IC|1|15
 15|All in one resistor box 1/4w|1|35
-16|Metal rod[45cm+40cm]|2|0
+16|Aluminium hallow rod[40cm lenth]|2|0
 17|Bolts[screw]|20|0
 18|Nuts|20|0
-19|Clamps|4|0
+19|Aluminium angles|6|0
+20|L-clamp [1/2inch]|15|0
+21|Acrylic sheet|1|0
