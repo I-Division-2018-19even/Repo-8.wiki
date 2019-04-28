@@ -46,8 +46,8 @@
 Sl.no.|Name of the Material|Quantity|Price
 -|-|-|-|
 1|Arduino mega + cable |1|930
-2|IR Sensor|1|60
-3|60 RPM Gear DC Motor|1|170
+2|Stepper motor|2|0
+3|Stepper motor driver|1|0
 4|2CH Relay module|1|140
 5|POT 10K|1|8
 6|Bread board 440pts|1|90
@@ -60,9 +60,7 @@ Sl.no.|Name of the Material|Quantity|Price
 13|7805 IC|1|15
 14|All in one resistor box 1/4w|1|35
 15|Pulleys|4|0
-16|Stepper motor|2|0
-17|Stepper motor driver|1|0
-18|Timing Belt [74cm+66cm]|1|0
+16|Timing Belt [74cm+66cm]|1|0
 19|Metal rod[45cm+40cm]|2|0
 20|Bolts[screw]|20|0
 21|Nuts|20|0
