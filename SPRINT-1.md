@@ -63,6 +63,6 @@ Sl.no.|Name of the Material|Quantity|Price
 16|Aluminium hallow rod[40cm lenth]|2|0
 17|Bolts[screw]|20|0
 18|Nuts|20|0
-19|Aluminium angles|6|0
+19|Aluminium angles|8|0
 20|L-clamp [1/2inch]|15|0
-21|Acrylic sheet|1|0
+21|Acrylic sheet[300mm/80mm ,thikness[5mm]]|1|0
