@@ -5,22 +5,21 @@
 
 // define números de pinos do driver no arduino
 #include<Servo.h>
-Servo myservo
-const int stepPina = 3
-const int dirPina = 4
-const int stepPinb = 6
-const int dirPinb = 7
-int pos=0
-int x=0
-int y=0
-int z=0
-int p=1000
-int q=700
-int s=920
-int t=620
-
- 
-void setup () {
+  Servo myservo
+  const int stepPina = 3;
+  const int dirPina = 4;
+  const int stepPinb = 6;
+  const int dirPinb = 7;
+  int pos=0;
+  int x=0;
+  int y=0;
+  int z=0;
+  int p=1000;
+  int q=700;
+  int s=920;
+  int t=620;
+void setup ()
+ {
 // Define os dois pinos como Saídas
 myservo.attach(10);
 pinMode (stepPina, OUTPUT);
@@ -28,7 +27,8 @@ pinMode (dirPina, OUTPUT);
 pinMode (stepPinb, OUTPUT);
 pinMode (dirPinb, OUTPUT);
 }     
-void loop() {
+void loop()
+ {
 // permite que o motor se mova em uma direção particular
   for(; y < 3; y++)
   {
@@ -47,7 +47,8 @@ void loop() {
       r=r+40; 
 }
 digitalWrite(dirPinb, HIGH);
-{  int u;
+{  
+  int u;
      for(z=0; z <u; z++)
      {
       digitalWrite(stepPinb,HIGH);
