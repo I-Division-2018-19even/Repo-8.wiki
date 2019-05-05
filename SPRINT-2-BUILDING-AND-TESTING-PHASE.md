@@ -5,19 +5,19 @@
 
 // define números de pinos do driver no arduino
 #include<Servo.h>
-Servo myservo;
-const int stepPina = 3;
-const int dirPina = 4;
-const int stepPinb = 6;
-const int dirPinb = 7;
-int pos=0;
-int x=0;
-int y=0;
-int z=0;
-int p=1000;
-int q=700;
-int s=920;
-int t=620;
+Servo myservo
+const int stepPina = 3
+const int dirPina = 4
+const int stepPinb = 6
+const int dirPinb = 7
+int pos=0
+int x=0
+int y=0
+int z=0
+int p=1000
+int q=700
+int s=920
+int t=620
 
  
 void setup () {
