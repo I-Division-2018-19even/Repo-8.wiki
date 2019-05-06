@@ -37,3 +37,4 @@ Stepper motor[NIMA-17] are attached to the respective axsis using L clamps (usin
 ## DATE OF TESTING:-
 Functions|Planed input for the function|Test procedure for checking function|Expected output for the function|Actual output after testing|Result
 -|-|-|-|-|-
+1.|supplying voltage and code|uploading the code and control the movement along x-y axsis|movement of the X-Y axsis in expected direction| Proper movement of the x-y axsis in expected direction.|PASS
