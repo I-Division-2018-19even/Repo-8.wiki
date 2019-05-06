@@ -25,7 +25,8 @@ Stepper motor[NIMA-17] are attached to the respective axsis using L clamps (usin
 ## INTERACTION ASPECT DETAILS:-
     storage funnel stores the rangolli and move on the x y axsis according to the code.
 
-     Flow of rangollies can be controlled by the sevo motor and next patter can b drawn since ti is elvated from the base.
+     Flow of rangollies can be controlled by the sevo motor and next patter can b drawn 
+    since ti is elvated from the base.
    
 
 ## BUILT SUBSYSTEM PHOTO:-
