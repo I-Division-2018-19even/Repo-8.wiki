@@ -28,7 +28,7 @@
 
 
 ## Circuit Diagram
-![add image](https://user-images.githubusercontent.com/46940064/54084289-de747a00-4354-11e9-9e33-f1057cf348d1.PNG)
+![ccc](https://user-images.githubusercontent.com/46929291/57210083-f553e780-6ff8-11e9-87a2-cf2a7260db13.PNG)
 
 
 
