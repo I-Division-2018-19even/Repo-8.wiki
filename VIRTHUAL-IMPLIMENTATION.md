@@ -28,7 +28,7 @@ SI.no|Name of the material|Quantity
 ![fw](https://user-images.githubusercontent.com/46929291/54087851-738b6900-437d-11e9-8f59-8700fb34ff67.png)## 3D Model
 
 
-# #BILL OF MATERIAL
+ ## BILL OF MATERIAL
 SI NO.|Name of the materials|Quantity|price
 -|-|-|-
 1|Arduino mega + cable |1|930
@@ -41,7 +41,12 @@ SI NO.|Name of the materials|Quantity|price
 8|Wire Stripper|1|55
 9|Acrylic sheet[30-9,thickness[5mm]|1|
 10|Acrylic sheet[9-5,thickness[4mm]|4|
-11|
+11|12v 2A Adapter|1|200
+12|Aluminium hallow rod[40cm lenth]|4|0
+13|Bolts[screw]|20|0
+14|Nuts|20|0
+15|Aluminium angles|8|0
+16|L-clamp [1/2inch]|15|0
 
 
 
