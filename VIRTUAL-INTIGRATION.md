@@ -46,8 +46,8 @@
 Sl.no.|Name of the Material|Quantity|Price
 -|-|-|-|
 1|Arduino mega + cable |1|930
-2|Stepper motor|2|650
-3|Stepper motor driver|1|100
+2|Stepper motor[NEMA-17]|2|650
+3|Stepper motor driver[A4988]|2|100
 4|2CH Relay module|1|140
 5|Pulleys|4|500
 6|Timing Belt [74cm+66cm]|1|200
