@@ -10,7 +10,7 @@ Timier belt is used to move the storage unit holeder in x y axsis.
 
 Actuators are attached  to frame usine L clamps (usings bolt).
 
-Stepper motor are attached to the respective axsis using L clamps (using bolt).
+Stepper motor[NIMA-17] are attached to the respective axsis using L clamps (using bolt).
 
 
 
