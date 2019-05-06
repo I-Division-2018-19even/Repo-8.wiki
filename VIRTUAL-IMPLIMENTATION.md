@@ -38,7 +38,7 @@ SI.no|Name of the material|Quantity
 SI NO.|Name of the materials|Quantity|price
 -|-|-|-
 1|Arduino mega + cable |1|930
-2|Stepper motor [NIMA-17]|2|650
+2|Stepper motor [NEMA-17]|2|650
 3|Stepper motor driver[A4988]|2|100
 4|2CH Relay module|1|140
 5|Pulleys|4|500
