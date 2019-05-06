@@ -31,9 +31,17 @@ SI.no|Name of the material|Quantity
 ##BILL OF MATERIAL
 SI NO.|Name of the materials|Quantity|price
 -|-|-|-
-1|Aluminium Rod|4|0
-2|
-
+1|Arduino mega + cable |1|930
+2|Stepper motor|2|650
+3|Stepper motor driver|1|100
+4|2CH Relay module|1|140
+5|Pulleys|4|500
+6|Timing Belt [74cm+66cm]|1|200
+7|Bread board 440pts|1|90
+8|Wire Stripper|1|55
+9|Acrylic sheet[300mm-90mm,thikness[4mm]|1|
+10|Acrylic sheet|4|
+11|
 
 
 
