@@ -39,8 +39,8 @@ SI NO.|Name of the materials|Quantity|price
 6|Timing Belt [74cm+66cm]|1|200
 7|Bread board 440pts|1|90
 8|Wire Stripper|1|55
-9|Acrylic sheet[30-9,thickness[5mm]|1|
-10|Acrylic sheet[9-5,thickness[4mm]|4|
+9|Acrylic sheet[30-9,thickness[5mm]|1|0
+10|Acrylic sheet[9-5,thickness[4mm]|4|0
 11|12v 2A Adapter|1|200
 12|Aluminium hallow rod[40cm lenth]|4|0
 13|Bolts[screw]|20|0
