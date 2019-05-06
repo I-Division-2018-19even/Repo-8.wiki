@@ -26,6 +26,7 @@ Stepper motor[NIMA-17] are attached to the respective axsis using L clamps (usin
    
 
 ## BUILT SUBSYSTEM PHOTO:-
+![](https://user-images.githubusercontent.com/46929291/57208903-cdae5080-6ff3-11e9-979b-2adcab35fbcc.jpeg)
 
 
 # TESTING PHASE
