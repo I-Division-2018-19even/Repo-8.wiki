@@ -28,8 +28,7 @@ SI.no|Name of the material|Quantity
 ![fw](https://user-images.githubusercontent.com/46929291/54087851-738b6900-437d-11e9-8f59-8700fb34ff67.png)## 3D Model
 
 ## Circuit Diagram
-
-https://user-images.githubusercontent.com/46929291/57209866-f3d5ef80-6ff7-11e9-89fe-b8de88a5e84e.PNG
+![ccc](https://user-images.githubusercontent.com/46929291/57210083-f553e780-6ff8-11e9-87a2-cf2a7260db13.PNG)
 
 
 
